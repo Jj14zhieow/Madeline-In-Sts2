@@ -1,0 +1,5 @@
+{
+  "MADELINE-SPEED_POWER.title": "SpeedPower",
+  "MADELINE-SPEED_POWER.description": "Whenever you attack or gain Blocks through cards, increase Damage or gain Blocks. Then decrease this by 100 stacks. When your turn ends, remove this power.",
+  "MADELINE-SPEED_POWER.smartDescription": "Whenever you attack or gain Blocks through cards, increase Damage or gain Blocks by [blue]{Amount * 0.01}[/blue]. Then decrease this by 100 stacks. When your turn ends, remove this power."
+}

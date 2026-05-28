@@ -1,0 +1,9 @@
+{
+  "MADELINE-STRIKE.title": "Strike",
+  "MADELINE-STRIKE.description": "Deal {Damage:diff()} Damage.",
+  "MADELINE-DEFEND.title": "Defend",
+  "MADELINE-DEFEND.description": "Gain {Block:diff()} Block",
+  "MADELINE-SPRINT.title": "Sprint",
+  "MADELINE-SPRINT.description": "Gain {Speed} [gold]Speed[/gold]."
+
+}
